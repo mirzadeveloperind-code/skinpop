@@ -1,6 +1,6 @@
 
 import { useState, useEffect } from 'react';
-import './BestSellers.css';
+import './Bestsellers.css';
 import { Link } from 'react-router-dom';
 const imageModules = import.meta.glob(
   '../assets/*.{png,jpg,jpeg,webp}',
@@ -146,5 +146,6 @@ const getProductImage = (image) => {
 };
 
 export default BestSellers;
+
 
 
