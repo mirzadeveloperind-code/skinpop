@@ -1,0 +1,135 @@
+
+.category-section {
+  background: #fcf5f7;
+  padding: 65px 28px 70px;
+  width: 100%;
+}
+
+.category-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 25px;
+  margin-bottom: 45px;
+}
+
+.category-eyebrow {
+  color: #ad5965;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.category-heading h2 {
+  color: #3d2c2a;
+  font-size: clamp(28px, 3vw, 50px);
+  font-weight: 300;
+  margin: 0;
+  letter-spacing: -1.5px;
+}
+
+.category-heading h2 strong {
+  font-weight: 700;
+}
+
+.shop-all-link {
+  color: #302421;
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  border-bottom: 1px solid #b8a5a2;
+  padding-bottom: 7px;
+  margin-bottom: 5px;
+}
+
+.shop-all-link i {
+  margin-left: 12px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.category-item {
+  text-align: center;
+  text-decoration: none;
+  color: #302421;
+  min-width: 0;
+}
+
+.category-image {
+  width: 100%;
+  max-width: 220px;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto 22px;
+  border-radius: 50%;
+  background: #f8edf1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  transition: transform 0.35s ease;
+}
+
+.category-image img {
+  width: 85%;
+  height: 85%;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.category-item:hover .category-image img {
+  transform: scale(1.1);
+}
+
+.category-item h3 {
+  font-size: 21px;
+  font-weight: 500;
+  margin-bottom: 7px;
+}
+
+.category-item p {
+  color: #796b68;
+  font-size: 17px;
+  margin: 0;
+}
+
+@media (max-width: 992px) {
+  .category-grid {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 35px;
+  }
+}
+
+@media (max-width: 576px) {
+  .category-section {
+    padding: 45px 18px;
+  }
+
+  .category-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-bottom: 30px;
+  }
+
+  .category-heading h2 {
+    font-size: 30px;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px 15px;
+  }
+
+  .category-item h3 {
+    font-size: 18px;
+  }
+
+  .category-item p {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,153 @@
+
+.shop-page {
+  min-height: 65vh;
+}
+
+.shop-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.shop-eyebrow {
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+.shop-heading h1 {
+  font-size: clamp(32px, 5vw, 48px);
+  margin: 12px 0;
+}
+
+.shop-heading h1 strong {
+  color: #bd6685;
+}
+
+.shop-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.shop-filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.shop-filters button {
+  padding: 9px 17px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.shop-filters button.active {
+  background: #bd6685;
+  border-color: #bd6685;
+  color: white;
+}
+
+.shop-search {
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  min-width: 220px;
+}
+
+.shop-result-count {
+  margin-bottom: 20px;
+}
+
+.shop-product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.shop-product-card {
+  border: 1px solid #eee;
+  background: white;
+  padding: 12px;
+}
+
+.shop-product-image {
+  display: block;
+  background: #f8f5f5;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+
+.shop-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.shop-product-info {
+  padding-top: 15px;
+}
+
+.shop-product-info p {
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.shop-product-info a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.shop-product-info h3 {
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.shop-product-info strong {
+  display: block;
+  margin-bottom: 12px;
+}
+
+.shop-product-info button {
+  width: 100%;
+  border: none;
+  background: #bd6685;
+  color: white;
+  padding: 11px;
+  cursor: pointer;
+}
+
+.shop-product-info button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+.shop-message {
+  text-align: center;
+  padding: 40px 0;
+}
+
+@media (max-width: 992px) {
+  .shop-product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .shop-product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .shop-controls {
+    align-items: stretch;
+  }
+
+  .shop-search {
+    width: 100%;
+  }
+}

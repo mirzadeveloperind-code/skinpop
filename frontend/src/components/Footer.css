@@ -1,0 +1,153 @@
+
+.skinpop-footer {
+  background: #f8e9ed;
+  padding: 65px 5% 25px;
+  color: #302321;
+  font-family: 'Outfit', sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 2.2fr repeat(4, 1fr);
+  gap: 55px;
+  max-width: 1500px;
+  margin: auto;
+}
+
+.footer-logo {
+  width: 155px;
+  height: auto;
+  object-fit: contain;
+  margin-bottom: 30px;
+}
+
+.footer-newsletter h3 {
+  font-size: 25px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.footer-newsletter p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #665553;
+  margin-bottom: 35px;
+  max-width: 450px;
+}
+
+.newsletter-form {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #d9c5c9;
+  padding-bottom: 12px;
+  max-width: 480px;
+}
+
+.newsletter-form input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font: inherit;
+  font-size: 16px;
+}
+
+.newsletter-form button {
+  border: none;
+  background: transparent;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.newsletter-form button span {
+  margin-left: 8px;
+  font-size: 22px;
+}
+
+.footer-newsletter small {
+  display: block;
+  margin-top: 18px;
+  color: #765f5e;
+  font-size: 15px;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.footer-column h4 {
+  font-size: 15px;
+  letter-spacing: 2px;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
+.footer-column a {
+  color: #554440;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.footer-column a:hover {
+  color: #c46b83;
+}
+
+.footer-bottom {
+  max-width: 1500px;
+  margin: 55px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid #e2cdd1;
+  display: flex;
+  justify-content: space-between;
+  color: #765f5e;
+  font-size: 14px;
+}
+
+@media (max-width: 992px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+
+  .footer-newsletter {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 576px) {
+  .skinpop-footer {
+    padding: 45px 6% 20px;
+  }
+
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px 20px;
+  }
+
+  .footer-newsletter {
+    grid-column: 1 / -1;
+  }
+
+  .footer-newsletter h3 {
+    font-size: 21px;
+  }
+
+  .footer-newsletter p {
+    font-size: 15px;
+  }
+
+  .footer-column a {
+    font-size: 14px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 8px;
+  }
+}

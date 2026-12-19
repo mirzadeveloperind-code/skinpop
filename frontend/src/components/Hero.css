@@ -1,0 +1,663 @@
+
+/* ================================
+   SKINPOP HERO SECTION
+================================ */
+
+.beauty-hero {
+  position: relative;
+  width: calc(100% - 80px);
+  min-height: 680px;
+  margin: 24px auto 0;
+  border-radius: 38px;
+  overflow: hidden;
+  background: #54251f;
+  isolation: isolate;
+}
+
+.beauty-hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: -2;
+}
+
+.beauty-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(48, 15, 10, 0.86) 0%,
+    rgba(65, 25, 20, 0.58) 38%,
+    rgba(65, 25, 20, 0.04) 75%
+  );
+  z-index: -1;
+}
+
+.beauty-hero-content {
+  position: relative;
+  min-height: 680px;
+  padding: 75px 5%;
+}
+
+/* ================================
+   HERO LEFT CONTENT
+================================ */
+
+.hero-copy {
+  width: 48%;
+  max-width: 650px;
+  color: #fff;
+  padding-top: 5px;
+  text-align: left;
+}
+
+.hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  font-family: 'Outfit', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+}
+
+.hero-eyebrow i {
+  color: #edbd82;
+  font-size: 19px;
+}
+
+.hero-copy h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(48px, 5vw, 76px);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -2px;
+  color: #fff;
+  margin: 0 0 24px;
+  max-width: 650px;
+}
+
+.hero-copy h1 strong {
+  font-weight: 700;
+}
+
+.hero-description {
+  font-family: 'Outfit', sans-serif;
+  font-size: 18px;
+  line-height: 1.7;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.92);
+  max-width: 520px;
+  margin: 0;
+}
+
+/* ================================
+   HERO BUTTONS
+================================ */
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 38px;
+}
+
+.hero-primary-btn,
+.hero-secondary-btn {
+  min-height: 68px;
+  padding: 0 35px;
+  border-radius: 50px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  font-family: 'Outfit', sans-serif;
+  font-size: 19px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.hero-primary-btn {
+  background: #ae5965;
+  color: #fff;
+}
+
+.hero-primary-btn:hover {
+  background: #984854;
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+.hero-secondary-btn {
+  background: #fff;
+  color: #30211f;
+}
+
+.hero-secondary-btn:hover {
+  background: #f7e8e9;
+  color: #30211f;
+  transform: translateY(-3px);
+}
+
+/* ================================
+   SHOP THE LOOK CARD
+================================ */
+
+.shop-look-card {
+  position: absolute;
+  right: 25px;
+  bottom: 25px;
+  width: 43%;
+  max-width: 720px;
+  padding: 28px;
+  border-radius: 18px;
+  background: #fff8f8;
+  color: #3d2926;
+  z-index: 2;
+}
+
+.shop-look-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.shop-look-heading h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 23px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.shop-look-heading span {
+  color: #806c67;
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.shop-look-heading span i {
+  color: #df8a6b;
+  font-size: 12px;
+  margin-right: 5px;
+}
+
+/* ================================
+   PRODUCT GRID
+================================ */
+
+.look-products {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.look-product {
+  min-width: 0;
+}
+
+.look-product-image {
+  width: 100%;
+  height: 125px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f5e9e9;
+}
+
+.look-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.look-product:hover .look-product-image img {
+  transform: scale(1.07);
+}
+
+.look-product h4 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.35;
+  margin: 13px 0 8px;
+  color: #3d2926;
+}
+
+.look-product-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+}
+
+.look-product-details span {
+  color: #897671;
+}
+
+.look-product-details strong {
+  color: #3d2926;
+  white-space: nowrap;
+  font-weight: 700;
+}
+
+/* ================================
+   ADD LOOK BUTTON
+================================ */
+
+.add-look-btn {
+  width: 100%;
+  min-height: 60px;
+  margin-top: 24px;
+  border: none;
+  border-radius: 50px;
+  background: #ae5965;
+  color: #fff;
+  font-family: 'Outfit', sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-look-btn:hover {
+  background: #984854;
+  transform: translateY(-2px);
+}
+
+.add-look-btn i {
+  margin-right: 8px;
+}
+
+/* ================================
+   SLIDER CONTROLS
+================================ */
+
+.hero-slider-controls {
+  position: absolute;
+  left: 25px;
+  bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  z-index: 3;
+}
+
+.shade-options {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  background: #fff;
+  border-radius: 50px;
+}
+
+.shade-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 50px;
+  background: transparent;
+  color: #3d2926;
+  font-family: 'Outfit', sans-serif;
+  font-size: 16px;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.shade-option.active {
+  background: #f5e4df;
+}
+
+.shade-dot {
+  width: 36px;
+  height: 36px;
+  display: inline-block;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #c46c75;
+}
+
+.shade-1 {
+  background: #df906f;
+}
+
+.shade-2 {
+  background: #9c4c35;
+}
+
+.slider-arrow {
+  width: 64px;
+  height: 64px;
+  border: none;
+  border-radius: 50%;
+  background: #fff;
+  color: #3d2926;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.slider-arrow:hover {
+  background: #ae5965;
+  color: #fff;
+}
+
+/* ================================
+   BRAND TICKER
+================================ */
+
+.brand-ticker {
+  width: 100%;
+  overflow: hidden;
+  background: #fff7f7;
+  border-bottom: 1px solid #f0e4e5;
+  padding: 17px 0;
+  margin-top: 0;
+}
+
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: ticker-scroll 35s linear infinite;
+}
+
+.ticker-content {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 45px;
+  padding-right: 45px;
+  white-space: nowrap;
+}
+
+.ticker-content span {
+  font-family: 'Outfit', sans-serif;
+  font-size: 16px;
+  color: #766765;
+  font-weight: 400;
+}
+
+.ticker-content b {
+  color: #d7a77d;
+  font-size: 18px;
+}
+
+@keyframes ticker-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.brand-ticker:hover .ticker-track {
+  animation-play-state: paused;
+}
+
+/* ================================
+   TABLET RESPONSIVE
+================================ */
+
+@media (max-width: 1100px) {
+  .beauty-hero {
+    width: calc(100% - 40px);
+  }
+
+  .beauty-hero-content {
+    padding: 55px 4%;
+  }
+
+  .hero-copy {
+    width: 52%;
+  }
+
+  .hero-copy h1 {
+    font-size: 54px;
+  }
+
+  .shop-look-card {
+    width: 45%;
+    padding: 20px;
+  }
+
+  .look-product-image {
+    height: 100px;
+  }
+
+  .hero-slider-controls {
+    left: 15px;
+  }
+
+  .shade-option {
+    padding: 8px 10px;
+    font-size: 14px;
+  }
+
+  .shade-dot {
+    width: 28px;
+    height: 28px;
+  }
+
+  .slider-arrow {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+/* ================================
+   MOBILE RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+  .beauty-hero {
+    width: calc(100% - 24px);
+    margin-top: 12px;
+    border-radius: 22px;
+    min-height: auto;
+  }
+
+  .beauty-hero-bg {
+    object-position: 65% center;
+  }
+
+  .beauty-hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(48, 15, 10, 0.88),
+      rgba(48, 15, 10, 0.55)
+    );
+  }
+
+  .beauty-hero-content {
+    min-height: auto;
+    padding: 55px 25px 25px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hero-copy {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .hero-eyebrow {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(36px, 9vw, 52px);
+    letter-spacing: -1.5px;
+    line-height: 1.12;
+  }
+
+  .hero-description {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .hero-actions {
+    margin-top: 25px;
+    gap: 10px;
+  }
+
+  .hero-primary-btn,
+  .hero-secondary-btn {
+    min-height: 52px;
+    padding: 0 20px;
+    font-size: 14px;
+  }
+
+  .shop-look-card {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    max-width: none;
+    margin-top: 35px;
+    padding: 18px;
+  }
+
+  .shop-look-heading h3 {
+    font-size: 19px;
+  }
+
+  .shop-look-heading span {
+    font-size: 12px;
+  }
+
+  .look-products {
+    gap: 10px;
+  }
+
+  .look-product-image {
+    height: 95px;
+  }
+
+  .look-product h4 {
+    font-size: 13px;
+  }
+
+  .look-product-details {
+    font-size: 12px;
+  }
+
+  .add-look-btn {
+    min-height: 50px;
+    font-size: 15px;
+  }
+
+  .hero-slider-controls {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    margin-top: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .shade-options {
+    width: 100%;
+    justify-content: center;
+    gap: 3px;
+  }
+
+  .shade-option {
+    gap: 5px;
+    padding: 8px;
+    font-size: 12px;
+  }
+
+  .shade-dot {
+    width: 23px;
+    height: 23px;
+  }
+
+  .slider-arrow {
+    width: 42px;
+    height: 42px;
+  }
+
+  .brand-ticker {
+    padding: 13px 0;
+  }
+
+  .ticker-content {
+    gap: 25px;
+    padding-right: 25px;
+  }
+
+  .ticker-content span {
+    font-size: 13px;
+  }
+}
+
+/* ================================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 400px) {
+  .beauty-hero-content {
+    padding: 40px 16px 20px;
+  }
+
+  .hero-copy h1 {
+    font-size: 36px;
+  }
+
+  .hero-primary-btn,
+  .hero-secondary-btn {
+    padding: 0 15px;
+    font-size: 13px;
+  }
+
+  .shop-look-card {
+    padding: 13px;
+  }
+
+  .look-product-image {
+    height: 78px;
+  }
+
+  .shade-option {
+    font-size: 11px;
+    padding: 6px;
+  }
+}
+
+/* ================================
+   ACCESSIBILITY
+================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track {
+    animation: none;
+  }
+
+  .hero-primary-btn,
+  .hero-secondary-btn,
+  .look-product-image img,
+  .slider-arrow {
+    transition: none;
+  }
+}

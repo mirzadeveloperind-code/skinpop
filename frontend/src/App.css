@@ -1,0 +1,54 @@
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Remove unwanted outer borders */
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Full width navbar */
+.navbar {
+  width: 100%;
+  border: none;
+}
+
+/* Full width hero */
+.hero-section {
+  width: 100%;
+  border: none;
+}
+
+/* Full width services */
+.services-section {
+  width: 100%;
+  border: none;
+}
+
+/* Full width about */
+.about-section {
+  width: 100%;
+  border: none;
+}
