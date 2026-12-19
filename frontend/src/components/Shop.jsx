@@ -4,7 +4,7 @@ import { Link, useSearchParams } from 'react-router-dom';
 import { useCart } from '../context/CartContext';
 import './Shop.css';
 
-const API_URL = 'http://localhost:5000';
+const API_URL = 'https://skinpop.onrender.com';
 
 const categories = [
   'All',
@@ -178,3 +178,4 @@ function Shop() {
 }
 
 export default Shop;
+

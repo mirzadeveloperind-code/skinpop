@@ -1,6 +1,7 @@
 
 const express = require('express');
 const cors = require('cors');
+const path = require('path');
 require('dotenv').config();
 
 const connectDB = require('./config/db');
@@ -12,12 +13,12 @@ const app = express();
 // Middleware
 app.use(cors());
 app.use(express.json());
-app.use('/uploads', express.static('uploads'));
+app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
 // Connect MongoDB
 connectDB();
 
-// Product Routes - ADD HERE
+// Routes
 app.use('/api/products', productRoutes);
 app.use('/api/orders', orderRoutes);
 

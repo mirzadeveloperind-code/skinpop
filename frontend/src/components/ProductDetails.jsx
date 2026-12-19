@@ -15,7 +15,7 @@ const ProductDetails = () => {
     const fetchProduct = async () => {
       try {
         const response = await fetch(
-          `http://localhost:5000/api/products/${id}`
+          `https://skinpop.onrender.com/api/products/${id}`
         );
 
         const data = await response.json();
@@ -75,4 +75,5 @@ const ProductDetails = () => {
 };
 
 export default ProductDetails;
+
 

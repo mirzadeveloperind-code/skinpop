@@ -23,7 +23,7 @@ const BestSellers = () => {
     const fetchProducts = async () => {
       try {
         const response = await fetch(
-          'http://localhost:5000/api/products'
+          'https://skinpop.onrender.com/api/products'
         );
 
         if (!response.ok) {
@@ -146,4 +146,5 @@ const getProductImage = (image) => {
 };
 
 export default BestSellers;
+
 
